@@ -95,6 +95,7 @@ The collectors save `data/raw/mdn_documents.json` and `data/raw/stackoverflow_do
 
 ## Learn more
 
+- Download the [offline team review and verification package](docs/team-review/README.md).
 - Filter results by source or topic and open **Preview** to see an excerpt.
 - Compare keyword, semantic, and hybrid search in IR Lab.
 - Read the [course report](docs/PROJECT_REPORT.md), [IR Lab guide](docs/IR_LAB.md), or [data dictionary](docs/DATA_DICTIONARY.md).

@@ -1,0 +1,13 @@
+{
+  "archive": "artifacts/TechSearch_Team_Explanation_Evidence.zip",
+  "size_bytes": 1115683,
+  "sha256": "aee21586b9fdf25549af04a132790e586e9f7a966e179a9f76b77cbcf028cb8b",
+  "files": 78,
+  "evidence_guides": 7,
+  "source_files": 60,
+  "screenshots": 11,
+  "internal_guide_links": 237,
+  "checkout_readme_links": 8,
+  "zip_crc": "passed",
+  "configured_and_pattern_credential_checks": "passed"
+}

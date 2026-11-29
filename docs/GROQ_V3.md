@@ -4,7 +4,7 @@ The repaired protocol is ready for human review. V1 and v2 are historical diagno
 
 ## Review the complete Development study
 
-1. Open [the offline study review](../artifacts/techsearch-study-review.html) in a browser. No server is needed.
+1. Download the HTML from the [team review package](team-review/README.md) and open it in a browser. No server is needed. The local project also generates `artifacts/techsearch-study-review.html`.
 2. Select one of the 50 queries. Its list shows unique documents from the saved top ten of all six methods. Open a title to read the complete indexed source.
 3. Add an optional comment and choose grade 0–3 or **Cannot judge**. The choice saves immediately. Reopen a document and select a grade again to edit it.
 4. Use **Next unjudged** to continue and **Export review JSON** to save a backup. Attach `techsearch-study-review.json` here when all pairs have a numeric grade.
@@ -13,7 +13,7 @@ The page saves progress in the current browser. **Import review JSON** restores 
 
 The same document can appear under different queries. Each query–document pair needs its own grade, and that grade applies to every method that retrieved it. The pool has 2,703 top-ten entries, 1,085 pairs, and 1,037 distinct documents.
 
-Chromium verified the complete study page offline, including document previews, edits, reload persistence, next-unjudged navigation, and JSON import and export. Synthetic checks covered a repeated document under different queries, duplicate and conflicting imports, and the partial-export scoring gate. The full suite passed 92 tests. [Study review browser receipt](../artifacts/execution/groq-dev50/study-review-browser/verification.json)
+Chromium verified the complete study page offline, including document previews, edits, reload persistence, next-unjudged navigation, and JSON import and export. Synthetic checks covered a repeated document under different queries, duplicate and conflicting imports, and the partial-export scoring gate. The full suite passed 92 tests. [Study review browser receipt](team-review/study-review-browser-verification.json)
 
 Compatible exports from the earlier [50-pair pilot page](../artifacts/techsearch-human-review.html) can be imported. Compatibility checks bind those pair identities to the same release, frozen study, and interpretation protocol. The earlier page and its files remain available.
 
